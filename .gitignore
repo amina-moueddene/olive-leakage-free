@@ -1,0 +1,10 @@
+*.jpg
+*.jpeg
+*.jfif
+*.png
+!results/**/*.png
+*.keras
+*.tflite
+*.pt
+__pycache__/
+.ipynb_checkpoints/
