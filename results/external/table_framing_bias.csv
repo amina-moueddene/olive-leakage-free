@@ -1,0 +1,10 @@
+cls,images,boxes_per_image,median_largest_box,closeup_ge_25pct,closeup_ge_50pct
+Healthy,213,2.385,0.231,0.441,0.052
+Anthracnose,113,3.885,0.116,0.195,0.044
+Peacock spot (Cycloconium),525,2.232,0.183,0.349,0.101
+Sooty mould (Fumagine),113,2.398,0.142,0.31,0.062
+Verticillium wilt,150,1.553,0.178,0.273,0.02
+Olive knot,131,2.366,0.102,0.099,0.023
+Black scale,149,1.792,0.191,0.369,0.107
+External healthy,972,1.0,0.198,0.362,0.156
+External peacock,1458,1.0,0.175,0.304,0.036

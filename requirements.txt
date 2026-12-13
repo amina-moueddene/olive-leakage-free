@@ -1,0 +1,12 @@
+tensorflow>=2.15
+ultralytics>=8.1
+numpy
+pandas
+scikit-learn
+scipy
+statsmodels
+matplotlib
+seaborn
+pillow
+unrar-cffi
+gdown

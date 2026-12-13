@@ -1,0 +1,5 @@
+model,cls,ext_AP50,ext_AP5095,ext_P,ext_R,internal_AP50,internal_AP5095
+yolov8n,Healthy,0.378,0.264,0.0,0.0,0.216,0.076
+yolov8n,Peacock spot,0.68,0.468,0.654,0.992,0.841,0.605
+yolov8s,Healthy,0.029,0.016,0.0,0.0,0.162,0.064
+yolov8s,Peacock spot,0.662,0.502,0.647,0.983,0.824,0.586

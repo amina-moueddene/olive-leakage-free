@@ -1,0 +1,415 @@
+{
+  "data_root": "/kaggle/input/datasets/aminamdn/olivedata1-boxes/olivedata1-boxes",
+  "boxes": {
+    "train": {
+      "Anthracnose": 318,
+      "Black scale": 184,
+      "Healthy": 397,
+      "Olive knot": 234,
+      "Peacock spot": 838,
+      "Sooty mould": 185,
+      "Verticillium wilt": 177,
+      "Total": 2333
+    },
+    "valid": {
+      "Anthracnose": 62,
+      "Black scale": 46,
+      "Healthy": 76,
+      "Olive knot": 36,
+      "Peacock spot": 195,
+      "Sooty mould": 43,
+      "Verticillium wilt": 27,
+      "Total": 485
+    },
+    "test": {
+      "Anthracnose": 62,
+      "Black scale": 36,
+      "Healthy": 35,
+      "Olive knot": 40,
+      "Peacock spot": 140,
+      "Sooty mould": 40,
+      "Verticillium wilt": 29,
+      "Total": 382
+    },
+    "total": {
+      "Anthracnose": 442,
+      "Black scale": 266,
+      "Healthy": 508,
+      "Olive knot": 310,
+      "Peacock spot": 1173,
+      "Sooty mould": 268,
+      "Verticillium wilt": 233,
+      "Total": 3200
+    }
+  },
+  "images": {
+    "test": 189,
+    "train": 1001,
+    "valid": 204
+  },
+  "boxes_per_image": 2.2955523672883786,
+  "training": {
+    "yolov8n": {
+      "weights": "/kaggle/working/yolo_v1/runs/yolov8n/weights/best.pt",
+      "epochs": 150,
+      "minutes": 22.2,
+      "best_epoch": 114
+    },
+    "yolov8s": {
+      "weights": "/kaggle/working/yolo_v1/runs/yolov8s/weights/best.pt",
+      "epochs": 150,
+      "minutes": 34.7,
+      "best_epoch": 125
+    }
+  },
+  "validation": {
+    "yolov8n": {
+      "tta": true,
+      "conf": 0.5475475475475475,
+      "val_map50": 0.5719618757848094,
+      "val_map5095": 0.34797120573527257,
+      "val_map5095_plain": 0.33120755312598166,
+      "val_map5095_tta": 0.34797120573527257,
+      "val_f1_at_conf": 0.5880408525921494
+    },
+    "yolov8s": {
+      "tta": true,
+      "conf": 0.43843843843843844,
+      "val_map50": 0.5887801609498878,
+      "val_map5095": 0.36281796262807,
+      "val_map5095_plain": 0.3446821098634829,
+      "val_map5095_tta": 0.36281796262807,
+      "val_f1_at_conf": 0.6078881466459051
+    }
+  },
+  "selected_model": "yolov8s",
+  "test": {
+    "yolov8n": {
+      "tta": true,
+      "conf": 0.5475475475475475,
+      "map50_ultralytics": 0.5320338690432299,
+      "map5095_ultralytics": 0.3168625380027137,
+      "map50": 0.5188910775997663,
+      "map5095": 0.31118802171086435,
+      "P": 0.639406884430344,
+      "R": 0.5197481959042423,
+      "F1": 0.5709966170642982,
+      "ci95_group_bootstrap": {
+        "map50": [
+          0.45587938746505846,
+          0.6115863939380018
+        ],
+        "map5095": [
+          0.27293637713274993,
+          0.3707591009091849
+        ],
+        "P": [
+          0.5736456376056752,
+          0.7235116515919591
+        ],
+        "R": [
+          0.45048054811792365,
+          0.5926286581852175
+        ],
+        "F1": [
+          0.5026261438053323,
+          0.6320902865723521
+        ]
+      },
+      "per_class": {
+        "Anthracnose": {
+          "boxes": 62,
+          "P": 0.8696,
+          "R": 0.6452,
+          "AP50": 0.6917,
+          "AP50-95": 0.5196
+        },
+        "Black scale": {
+          "boxes": 36,
+          "P": 0.56,
+          "R": 0.3889,
+          "AP50": 0.3228,
+          "AP50-95": 0.1266
+        },
+        "Healthy": {
+          "boxes": 35,
+          "P": 0.3667,
+          "R": 0.3143,
+          "AP50": 0.2155,
+          "AP50-95": 0.0759
+        },
+        "Olive knot": {
+          "boxes": 40,
+          "P": 0.6667,
+          "R": 0.6,
+          "AP50": 0.6472,
+          "AP50-95": 0.4137
+        },
+        "Peacock spot": {
+          "boxes": 140,
+          "P": 0.8129,
+          "R": 0.8071,
+          "AP50": 0.8407,
+          "AP50-95": 0.6047
+        },
+        "Sooty mould": {
+          "boxes": 40,
+          "P": 0.5333,
+          "R": 0.4,
+          "AP50": 0.4028,
+          "AP50-95": 0.2433
+        },
+        "Verticillium wilt": {
+          "boxes": 29,
+          "P": 0.6667,
+          "R": 0.4828,
+          "AP50": 0.5115,
+          "AP50-95": 0.1945
+        }
+      }
+    },
+    "yolov8s": {
+      "tta": true,
+      "conf": 0.43843843843843844,
+      "map50_ultralytics": 0.5093951086396921,
+      "map5095_ultralytics": 0.30858083197250263,
+      "map50": 0.4940859326782317,
+      "map5095": 0.30938626396481544,
+      "P": 0.5556699450215872,
+      "R": 0.531068155849659,
+      "F1": 0.5404345380973675,
+      "ci95_group_bootstrap": {
+        "map50": [
+          0.4336455675373243,
+          0.5842665008664163
+        ],
+        "map5095": [
+          0.2673021772961883,
+          0.36855200209998756
+        ],
+        "P": [
+          0.5022032817923773,
+          0.6295623632632987
+        ],
+        "R": [
+          0.45880567518664445,
+          0.6018959580146744
+        ],
+        "F1": [
+          0.4778463141804161,
+          0.5968274646571454
+        ]
+      },
+      "per_class": {
+        "Anthracnose": {
+          "boxes": 62,
+          "P": 0.8302,
+          "R": 0.7097,
+          "AP50": 0.7111,
+          "AP50-95": 0.5298
+        },
+        "Black scale": {
+          "boxes": 36,
+          "P": 0.4545,
+          "R": 0.4167,
+          "AP50": 0.2849,
+          "AP50-95": 0.1353
+        },
+        "Healthy": {
+          "boxes": 35,
+          "P": 0.1395,
+          "R": 0.1714,
+          "AP50": 0.1616,
+          "AP50-95": 0.0645
+        },
+        "Olive knot": {
+          "boxes": 40,
+          "P": 0.6667,
+          "R": 0.65,
+          "AP50": 0.6956,
+          "AP50-95": 0.4239
+        },
+        "Peacock spot": {
+          "boxes": 140,
+          "P": 0.7823,
+          "R": 0.8214,
+          "AP50": 0.824,
+          "AP50-95": 0.586
+        },
+        "Sooty mould": {
+          "boxes": 40,
+          "P": 0.4255,
+          "R": 0.5,
+          "AP50": 0.3883,
+          "AP50-95": 0.2522
+        },
+        "Verticillium wilt": {
+          "boxes": 29,
+          "P": 0.5909,
+          "R": 0.4483,
+          "AP50": 0.3931,
+          "AP50-95": 0.1739
+        }
+      }
+    }
+  },
+  "speed_ms": {
+    "yolov8n": {
+      "preprocess": 1.6,
+      "inference": 4.6,
+      "postprocess": 0.62
+    },
+    "yolov8s": {
+      "preprocess": 1.55,
+      "inference": 10.28,
+      "postprocess": 0.59
+    }
+  },
+  "annotation_efficiency": [
+    {
+      "fraction": 0.25,
+      "images": 256,
+      "map50": 0.4148459815113727,
+      "map5095": 0.23788264722036792
+    },
+    {
+      "fraction": 0.5,
+      "images": 506,
+      "map50": 0.4414120062388312,
+      "map5095": 0.26517423695886033
+    },
+    {
+      "fraction": 1.0,
+      "images": 1001,
+      "map50": 0.5320338690432299,
+      "map5095": 0.3168625380027137
+    }
+  ],
+  "external": {
+    "results": {
+      "yolov8n": {
+        "tta": true,
+        "conf": 0.5475475475475475,
+        "map50_ultralytics": 0.39422241095486404,
+        "map5095_ultralytics": 0.29710569876948534,
+        "map50": 0.5290131455270451,
+        "map5095": 0.36622347859601645,
+        "P": 0.32677345537757435,
+        "R": 0.49583333333333335,
+        "F1": 0.3939310344827586,
+        "ci95_group_bootstrap": {
+          "map50": [
+            0.347681009667282,
+            0.6020165383717893
+          ],
+          "map5095": [
+            0.24004258217495952,
+            0.4346794992474125
+          ],
+          "P": [
+            0.31479482596442776,
+            0.3393576865857104
+          ],
+          "R": [
+            0.4929820742411957,
+            0.4982518092940579
+          ],
+          "F1": [
+            0.3847218282664687,
+            0.40306129872473456
+          ]
+        },
+        "pct_boxes_other_class": 0.0009144947416552355,
+        "pct_images_without_box": 0.030762371823450735,
+        "aculus_images_with_box": 0.9611872146118722,
+        "aculus_boxes_per_image": 0.9611872146118722,
+        "aculus_box_classes": {
+          "Peacock spot": 842
+        }
+      },
+      "yolov8s": {
+        "tta": true,
+        "conf": 0.43843843843843844,
+        "map50_ultralytics": 0.34287068675780624,
+        "map5095_ultralytics": 0.2587683159031323,
+        "map50": 0.345813777940845,
+        "map5095": 0.25889357126150775,
+        "P": 0.32350251486053955,
+        "R": 0.4913194444444444,
+        "F1": 0.3901295836779708,
+        "ci95_group_bootstrap": {
+          "map50": [
+            0.3272821042489493,
+            0.3699699872326284
+          ],
+          "map5095": [
+            0.24603246512918547,
+            0.27443099072693244
+          ],
+          "P": [
+            0.3113963782579821,
+            0.33659249410228326
+          ],
+          "R": [
+            0.4878634216741013,
+            0.4943130488410666
+          ],
+          "F1": [
+            0.38108299366457443,
+            0.3998356595785398
+          ]
+        },
+        "pct_boxes_other_class": 0.0009136592051164915,
+        "pct_images_without_box": 0.02808738296923763,
+        "aculus_images_with_box": 0.954337899543379,
+        "aculus_boxes_per_image": 0.9554794520547946,
+        "aculus_box_classes": {
+          "Anthracnose": 1,
+          "Peacock spot": 836
+        }
+      }
+    },
+    "per_class": [
+      {
+        "model": "yolov8n",
+        "cls": "Healthy",
+        "ext_AP50": 0.3776,
+        "ext_AP5095": 0.2642,
+        "ext_P": 0.0,
+        "ext_R": 0.0,
+        "internal_AP50": 0.2155,
+        "internal_AP5095": 0.0759
+      },
+      {
+        "model": "yolov8n",
+        "cls": "Peacock spot",
+        "ext_AP50": 0.6804,
+        "ext_AP5095": 0.4683,
+        "ext_P": 0.6535,
+        "ext_R": 0.9917,
+        "internal_AP50": 0.8407,
+        "internal_AP5095": 0.6047
+      },
+      {
+        "model": "yolov8s",
+        "cls": "Healthy",
+        "ext_AP50": 0.0294,
+        "ext_AP5095": 0.0162,
+        "ext_P": 0.0,
+        "ext_R": 0.0,
+        "internal_AP50": 0.1616,
+        "internal_AP5095": 0.0645
+      },
+      {
+        "model": "yolov8s",
+        "cls": "Peacock spot",
+        "ext_AP50": 0.6622,
+        "ext_AP5095": 0.5016,
+        "ext_P": 0.647,
+        "ext_R": 0.9826,
+        "internal_AP50": 0.824,
+        "internal_AP5095": 0.586
+      }
+    ]
+  }
+}

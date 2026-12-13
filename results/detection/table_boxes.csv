@@ -1,0 +1,9 @@
+,train,valid,test,total
+Anthracnose,318,62,62,442
+Black scale,184,46,36,266
+Healthy,397,76,35,508
+Olive knot,234,36,40,310
+Peacock spot,838,195,140,1173
+Sooty mould,185,43,40,268
+Verticillium wilt,177,27,29,233
+Total,2333,485,382,3200

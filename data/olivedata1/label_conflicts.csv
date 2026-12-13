@@ -1,0 +1,53 @@
+rel_path,orig_split,label,label_name,md5
+test/3-Fumigina/a (65).jfif,test,3,Sooty mould (Fumagine),10b6118a4b916719ddec6ac05e6d63c4
+train/2-cycloconium OP/a (12).jfif,train,2,Peacock spot (Cycloconium),10b6118a4b916719ddec6ac05e6d63c4
+test/2-cycloconium OP/a (12).jfif,test,2,Peacock spot (Cycloconium),10b6118a4b916719ddec6ac05e6d63c4
+train/3-Fumigina/a (65).jfif,train,3,Sooty mould (Fumagine),10b6118a4b916719ddec6ac05e6d63c4
+train/2-cycloconium OP/a (303).jfif,train,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+train/2-cycloconium OP/a (330).jfif,train,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+train/2-cycloconium OP/a (460).jfif,train,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+train/2-cycloconium OP/a (468).jfif,train,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+train/1-Anthracnose/Leaf/a (28).jfif,train,1,Anthracnose,3acb07c51307931a33f8e01db457a625
+test/1-Anthracnose/Leaf/a (28).jfif,test,1,Anthracnose,3acb07c51307931a33f8e01db457a625
+test/2-cycloconium OP/a (460).jfif,test,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+test/2-cycloconium OP/a (330).jfif,test,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+test/2-cycloconium OP/a (303).jfif,test,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+test/2-cycloconium OP/a (468).jfif,test,2,Peacock spot (Cycloconium),3acb07c51307931a33f8e01db457a625
+test/5-knot/a (102).jfif,test,5,Olive knot,442eea9047d90ecdb71b91853cbf3c9b
+train/5-knot/a (102).jfif,train,5,Olive knot,442eea9047d90ecdb71b91853cbf3c9b
+train/5-knot/a (67).jfif,train,5,Olive knot,442eea9047d90ecdb71b91853cbf3c9b
+test/5-knot/a (67).jfif,test,5,Olive knot,442eea9047d90ecdb71b91853cbf3c9b
+train/5-knot/a (8).jfif,train,5,Olive knot,442eea9047d90ecdb71b91853cbf3c9b
+test/5-knot/a (8).jfif,test,5,Olive knot,442eea9047d90ecdb71b91853cbf3c9b
+train/6-cochenille noire (Saissetia oleae)/a (40).jfif,train,6,Black scale,442eea9047d90ecdb71b91853cbf3c9b
+test/6-cochenille noire (Saissetia oleae)/a (40).jfif,test,6,Black scale,442eea9047d90ecdb71b91853cbf3c9b
+train/3-Fumigina/a (84).jfif,train,3,Sooty mould (Fumagine),59c736f36e682eb6bb4bf6702fadb531
+test/6-cochenille noire (Saissetia oleae)/a (96).jfif,test,6,Black scale,59c736f36e682eb6bb4bf6702fadb531
+test/3-Fumigina/a (84).jfif,test,3,Sooty mould (Fumagine),59c736f36e682eb6bb4bf6702fadb531
+train/6-cochenille noire (Saissetia oleae)/a (96).jfif,train,6,Black scale,59c736f36e682eb6bb4bf6702fadb531
+test/2-cycloconium OP/a (15).jfif,test,2,Peacock spot (Cycloconium),69f038b84b5d7d4390cd602e6e30bfda
+train/2-cycloconium OP/a (15).jfif,train,2,Peacock spot (Cycloconium),69f038b84b5d7d4390cd602e6e30bfda
+train/5-knot/a (119).jfif,train,5,Olive knot,69f038b84b5d7d4390cd602e6e30bfda
+test/5-knot/a (119).jfif,test,5,Olive knot,69f038b84b5d7d4390cd602e6e30bfda
+test/6-cochenille noire (Saissetia oleae)/a (115).jfif,test,6,Black scale,9993f355dabb65dd5b354230105736b0
+train/6-cochenille noire (Saissetia oleae)/a (31).jfif,train,6,Black scale,9993f355dabb65dd5b354230105736b0
+train/6-cochenille noire (Saissetia oleae)/a (115).jfif,train,6,Black scale,9993f355dabb65dd5b354230105736b0
+train/3-Fumigina/a (99).jfif,train,3,Sooty mould (Fumagine),9993f355dabb65dd5b354230105736b0
+test/3-Fumigina/a (99).jfif,test,3,Sooty mould (Fumagine),9993f355dabb65dd5b354230105736b0
+test/6-cochenille noire (Saissetia oleae)/a (31).jfif,test,6,Black scale,9993f355dabb65dd5b354230105736b0
+train/5-knot/a (50).jfif,train,5,Olive knot,ab50951df4c94f8be49b593904ab8d7a
+train/6-cochenille noire (Saissetia oleae)/a (69).jfif,train,6,Black scale,ab50951df4c94f8be49b593904ab8d7a
+test/6-cochenille noire (Saissetia oleae)/a (69).jfif,test,6,Black scale,ab50951df4c94f8be49b593904ab8d7a
+test/5-knot/a (50).jfif,test,5,Olive knot,ab50951df4c94f8be49b593904ab8d7a
+test/1-Anthracnose/images (14).jpg,test,1,Anthracnose,b2cbfe6fbd70d40b3a0d486df92f9a66
+train/1-Anthracnose/images (14).jpg,train,1,Anthracnose,b2cbfe6fbd70d40b3a0d486df92f9a66
+train/3-Fumigina/Fruit/a (94).jfif,train,3,Sooty mould (Fumagine),b2cbfe6fbd70d40b3a0d486df92f9a66
+test/3-Fumigina/Fruit/a (94).jfif,test,3,Sooty mould (Fumagine),b2cbfe6fbd70d40b3a0d486df92f9a66
+test/2-cycloconium OP/a (256).jfif,test,2,Peacock spot (Cycloconium),ccf678910deacc658e7dd2a8d7762691
+train/2-cycloconium OP/a (256).jfif,train,2,Peacock spot (Cycloconium),ccf678910deacc658e7dd2a8d7762691
+train/1-Anthracnose/a (2).jfif,train,1,Anthracnose,ccf678910deacc658e7dd2a8d7762691
+test/1-Anthracnose/a (2).jfif,test,1,Anthracnose,ccf678910deacc658e7dd2a8d7762691
+test/5-knot/a (7).jfif,test,5,Olive knot,e37f5aa03fda249820fa9d38d3fa924d
+test/6-cochenille noire (Saissetia oleae)/a (1).jfif,test,6,Black scale,e37f5aa03fda249820fa9d38d3fa924d
+train/5-knot/a (7).jfif,train,5,Olive knot,e37f5aa03fda249820fa9d38d3fa924d
+train/6-cochenille noire (Saissetia oleae)/a (1).jfif,train,6,Black scale,e37f5aa03fda249820fa9d38d3fa924d

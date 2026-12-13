@@ -1,0 +1,13 @@
+Model,Metric,Value
+Dataset,Files / unique / kept,3180 / 1413 / 1403
+Dataset,Train / val / test,1008 / 205 / 190
+MobileNetV2,Selected phase / epoch,1 / 29
+MobileNetV2,Accuracy [group CI],"83.7% [77.9, 89.1]"
+MobileNetV2,Macro F1 [group CI],"82.2% [74.9, 88.1]"
+MobileNetV2,Balanced acc. / MCC,81.4% / 0.796
+MobileNetV2,Macro AUC / AP,0.982 / 0.914
+MobileNetV2,Deployed TFLite (McNemar p),int8 84.2% (p=1.000)
+EfficientNet-B0,Accuracy [group CI],"93.7% [90.0, 96.8]"
+EfficientNet-B0,Macro F1 [group CI],"92.8% [88.0, 96.5]"
+efficientnetb0,CV accuracy / macro F1 (mean ± std),90.2 ± 2.1% / 0.880 ± 0.025
+mobilenetv2,CV accuracy / macro F1 (mean ± std),85.6 ± 3.3% / 0.826 ± 0.036

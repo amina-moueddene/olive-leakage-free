@@ -1,0 +1,32 @@
+rel_path,md5,label_name,is_fruit,has_watermark,predicted,confidence
+test/3-Fumigina/a (78).jfif,54ef278abce8d68baf48a266dc939f34,Sooty mould (Fumagine),False,False,Peacock spot (Cycloconium),0.8157667
+test/1-Anthracnose/Leaf/a (40).jfif,813b34fd1cbbad8388450a7d1219a35f,Anthracnose,False,False,Peacock spot (Cycloconium),0.7987323
+test/0-health/a (24).jfif,b27ddd4c9b63b835e658fab74c851d05,Healthy,False,False,Anthracnose,0.7613352
+test/3-Fumigina/a (12).jfif,a910bc6ecd44cd82b1e68b25603ba4d3,Sooty mould (Fumagine),False,False,Black scale,0.72462636
+test/0-health/a (32).jfif,097ab449ef027a63403069ee9122a051,Healthy,False,False,Anthracnose,0.670639
+test/0-health/92093687_2527969190803775_9046827384677859328_n.jpg,35d273e27e22d955b316580ca4295971,Healthy,False,False,Peacock spot (Cycloconium),0.6658568
+test/4-verticilliose/a (86).jfif,beacc9e18543367992fb2ae93e5a7a41,Verticillium wilt,False,False,Peacock spot (Cycloconium),0.6467826
+test/5-knot/a (85).jfif,1644f606ae6392f2ce69f67bf6c47434,Olive knot,False,False,Black scale,0.61980236
+test/5-knot/a (54).jfif,9aca89cef67fce356ac1112971e07193,Olive knot,False,False,Black scale,0.5965902
+test/2-cycloconium OP/a (415).jfif,e65ad1d3939f6db8ea7a83f7a2968cb1,Peacock spot (Cycloconium),False,False,Sooty mould (Fumagine),0.58852065
+test/4-verticilliose/a (109).jfif,57743f0bd2e91cba5983bdbd30d0c1f0,Verticillium wilt,False,False,Healthy,0.58834356
+test/4-verticilliose/a (73).jfif,2cd57a4fbb567be10d7a75d9887a7903,Verticillium wilt,False,False,Peacock spot (Cycloconium),0.5786061
+test/2-cycloconium OP/a (381).jfif,8b489933da2c2a38600cb715a1f1ae07,Peacock spot (Cycloconium),False,False,Sooty mould (Fumagine),0.55610144
+test/6-cochenille noire (Saissetia oleae)/a (109).jfif,5b178195769b3f90bd84d5b4115fe8b3,Black scale,False,False,Verticillium wilt,0.5095701
+test/6-cochenille noire (Saissetia oleae)/a (2).jpg,e613fe26d9a0e16a736f0cdfc6013519,Black scale,False,False,Olive knot,0.49567774
+test/2-cycloconium OP/a (41).jpg,3e1f92907433ac1123faa209b9b548e8,Peacock spot (Cycloconium),False,False,Healthy,0.48167172
+test/6-cochenille noire (Saissetia oleae)/a (63).jfif,0a58db2dd3d59b34b3f3c98efc3e69a0,Black scale,False,False,Sooty mould (Fumagine),0.47301108
+test/3-Fumigina/a (71).jfif,8c92c25e3e50601a28fd58d88011813e,Sooty mould (Fumagine),False,False,Peacock spot (Cycloconium),0.47261104
+test/2-cycloconium OP/a (127).jfif,040390150236ef17f63fa34b354f7e5c,Peacock spot (Cycloconium),False,False,Sooty mould (Fumagine),0.45718133
+test/5-knot/a (19).jpg,12af8fcafbaad2aad150e7473c4e89cc,Olive knot,False,False,Black scale,0.4392751
+test/2-cycloconium OP/a (265).jfif,02be3701b997be9c2a7d6fecffc6c949,Peacock spot (Cycloconium),False,False,Verticillium wilt,0.40141112
+test/0-health/72851039_2379860198948009_4767459332587520000_n.jpg,142569feae6e630bc2876a54ae960065,Healthy,False,False,Peacock spot (Cycloconium),0.39562383
+test/2-cycloconium OP/a (331).jfif,0eeed08c93c76267f79a711923edff68,Peacock spot (Cycloconium),False,False,Sooty mould (Fumagine),0.3919261
+test/3-Fumigina/a (28).jfif,15baf951625182b8537b32189aae7494,Sooty mould (Fumagine),False,False,Peacock spot (Cycloconium),0.34026173
+test/3-Fumigina/a (27).jfif,c12b0c4ea76178cae456cab0768ee133,Sooty mould (Fumagine),False,False,Healthy,0.33510554
+test/6-cochenille noire (Saissetia oleae)/a (104).jfif,7f56a5d60e0f7d02eecc915ba3cf701a,Black scale,False,False,Peacock spot (Cycloconium),0.32617018
+test/0-health/a (34).jfif,62cfcbdb63f72ccc002d2dea6259d294,Healthy,False,False,Peacock spot (Cycloconium),0.32262146
+test/4-verticilliose/a (26).jpg,9d904104b5820dceddccb35c7d0015e0,Verticillium wilt,False,False,Healthy,0.31079802
+test/4-verticilliose/a (39).jpg,abf9c9646cd2301f5a3690283a7dc5e3,Verticillium wilt,False,False,Healthy,0.29260412
+test/0-health/87266705_2500498436884184_2637587356898557952_n.jpg,3756e2a210cd018505dd27123bd8fdaf,Healthy,False,False,Sooty mould (Fumagine),0.2795972
+test/6-cochenille noire (Saissetia oleae)/a (27).jfif,a1f2f10f08efebd8102031f9cf2e6430,Black scale,False,False,Healthy,0.22104268
