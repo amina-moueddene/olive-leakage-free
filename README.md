@@ -13,8 +13,7 @@ Code and data accompanying the article:
 | `data/external/` | Audit of the external dataset of Uğuz and Uysal (2021): MD5, original split, similarity groups and maximum similarity to *olivedata1* (`external_release.csv`), and the leaf boxes of the 2243 healthy and peacock spot images in YOLO format (`annotations_yolo.zip`). |
 | `notebooks/` | `01_classification_and_external.ipynb`: audit, grouping, MobileNetV2 and EfficientNet-B0, grouped cross-validation, TFLite export, external evaluation, open-set test and diagnostic experiments. `02_detection_yolov8.ipynb`: YOLOv8n/YOLOv8s training, test and external evaluation. Both were run on Kaggle (GPU). |
 | `scripts/` | `prepare_roboflow.py` (builds the Roboflow import folders from `groups_and_splits.csv`), `check_pixel_duplicates.py`. |
-| `results/` | Tables and JSON files with all numbers reported in the article. |
-| `docs/ANNOTATION_RULES.md` | The bounding-box annotation rules. |
+| `results/` | Tables and JSON files with the main results reported in the article. | `docs/ANNOTATION_RULES.md` | The bounding-box annotation rules. |
 | `models/` | See `models/README.md` (weights are attached to the GitHub release). |
 
 ## Images
