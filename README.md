@@ -2,7 +2,7 @@
 
 Code and data accompanying the article:
 
-> A. Moueddene, S. Asseknour, E. V. Mugisha, M. Lachgar. *A Leakage-Free, Box-Annotated Dataset and Evaluation Protocol for Olive Disease Detection, with a Multiplatform Field Application.* Submitted to *Computers and Electronics in Agriculture*.
+> A. Moueddene, M. Aatila, A. Balhag, O. Achbarou, A. Ikidid, M. Lachgar. *A Leakage-Free, Box-Annotated Dataset and Evaluation Protocol for Olive Disease Detection, with a Multiplatform Field Application.* Submitted to *Computers and Electronics in Agriculture*.
 
 ## What this repository contains
 
